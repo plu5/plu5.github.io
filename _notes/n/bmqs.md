@@ -3,7 +3,7 @@ layout: post
 title: BMQs
 date: 2026-01-08
 conversion_date: 2026-02-06 00:05
-modified_date: 2026-11-12 15:24
+modified_date: 2026-11-19 15:48
 categories: ukpol
 lang: en
 ---
@@ -2906,5 +2906,70 @@ BMQs tracker of how many of Shadow LotH questions the LotH answers: **1/2 answer
 -----
 
 [Spreadsheet](https://docs.google.com/spreadsheets/d/1bfMFJBynwUYCjbNI-F_FR9vbvz5fAf_zwecvlZEAQjI)
+
+## 2026-11-19
+finance bill, armed forces bill, cybersecurity and resilience network and information systems bill, cons opposition day, inequalities in cancer care, lifelong sex ed. finance bill, libdems opposition day.
+
+norman:
+- i know the house will want to join me in paying tribute to two great stalwarts of this place who have died this week: david evennett and john pardoe. David in particular will be remembered with huge affection by many colleagues, having only stepped down in 2024. we send all good wishes to his family and loved ones.
+- in other news, I'm pleased to report, Mr Speaker, that the Scottish Government has now responded to public concern about the annual cost of its hundreds of jobless employee ghost workers. Its position, formally set out this week by Ivan Mckee, the SNP's Minister for public sector reform, is that it has no idea how much they cost, no plans to find out, and no intention of changing the policy.
+- Mr Speaker, there is hardly a more hallowed convention of this House than the code of omerta, the vow of silence which binds the Whips' offices. Don Corleone himself would pale to think of the methods deployed over the years in order to enforce it. When Gyles Brandreth published a book aptly named _Breaking the Code_ about his time as a Whip, he received a letter with a black spot the following day. So I was rather surprised to hear about an interview given to none other than _Vogue_ magazine this month by the new Labour Chief Whip. In it we learn that she loves to collect clothes from the Paris fashion houses _Courage_ and _Pierre Cardin_. Brilliant, one might think, and in no way a parody of socialism. She ran off to the Left Bank when she was 17 in order, as she put it, to become André Breton of the surrealist. Breton's mantra was of course that, and I quote, "the simplest surrealist art consists of dashing down the street, revolver in hand, and firing blindly into the crowd," which explains rather a lot. But after a year, she said, of living off cheese and wine in France, the Chief Whip says she felt ill, perhaps not very surprisingly, something she attributes to never looking at a vegetable. Some might say, I couldn't possible comment, that she addressed this problem when she joined the Labour party shortly thereafter. It can hardly be coincidental, but we hope we're[?] not quite the cure she needed. Faithful to André Breton's mantra, she barely became an MP just two years ago, before she decapitated the last Prime Minister. Why? Because, in her words, and I quote from the interview, "after a couple of years in Government, people came away thinking 'what is happening to us? We're just more skint.'" The Labour party, as she says, needed to be saved. I can hardly put it better myself, Mr Speaker, except I'd say the country needs to be saved from the Labour party. The Chief Whip ends her interview in Vogue by saying "I said all that stuff before about teambuilding, but I'm not going to take any (expletive deleted) and I don't (expletive deleted) about." A bit panicky, you might think, but at least a bit more on-message for the Whips' office. Mr Speaker, the modern art of spinning was invented by a vastly lesser A. Campbell, Alistair Campbell, under Tony Blair. But in the Leader's 50 years as Deputy and then Chief Whip, I'm bound to ask him for his views on this topic. Does this interview mark a new direction of spin from the Labour party? Instead of the dark arts, can we now expect some salacious tidbits from the Deputy Chief Whip in _Cosmo_ or _Grazia_ magazine, or perhaps a pearl-clutching confessional from the Leader himself in the pages of _HELLO!_ magazine. Mr Speaker, instead of my asking for a debate, perhaps we could all ask the Labour Chief Whip for what she might call an expletive-deleted period of silence.
+
+campbell:
+- thank you very much indeed, mr speaker. can i first of all, mr speaker, before i respond to the comments of the shadow leader of the house, I want to welcome home the crew of _HMS Vengeance_ following their record-breaking 217-day submerged deployment. And to put that into context, Mr Speaker, if the crew were to take the same deployment today, they wouldn't return until the 24th of June 2027. Spending 7 months beneath the surface as a submariner takes extraordinary professionalism, quiet resilience, and personal sacrifice, and also, I have to say, the silent sacrifice of their family. So I just want to place on record my thanks, and I'm sure the thanks of every Member of the House, to the members and their families of the 140-strong crew for enduring to keep the UK safe.
+- i want to join the shadow leader of the house in paying tribute to sir david evennett who passed away on tuesday after a short retirement from this house. he served as a Conservative Whip in Opposition and in Government, in addition to being a vice chairman of the party. I found him, Mr Speaker, a worthy adversary as a Whip. He was always good company, and he was, in my view, and in the view of many others, a genuine and caring man. my thoughts are with his loved ones during this difficult time.
+- and in that vein, i know that the whole house would also wish to join me in paying tribute to the former cornwall north mp john pardoe, and lord davies of oldham, who both rightly-- recently passed away, and my thoughts are with their loved ones to whom i send my sincere condolences.
+- mr speaker, an issue frequently raised with me during these sessions is access to banking services. Following the review conducted by Richard Lloyd this week, we announced that we're bringing forward new legal protections through the Financial Services and Markets Bill to protect access to the essential face-to-face banking services that many of our constituents rely on.
+- Another matter often raised with me is the feudal leasehold system, and last week we acted to protect leaseholders by introducing regulations that will improve the fairness and transparency of service charges. And today we're introducing the Commonhold and Leasehold Reform Bill. The Bill will deliver a revitalised commonhold model, much needed leasehold reform, and fairer rules for estate rent charges.
+- let me turn now to the comments of the shadow leader, in which he talks at length about the chief whip's interview in vogue. I thought it was a rather good interview actually, and set out not simply what a thoroughly decent individual person she is, but also what a fantastic politician she is too, and I think I understand what he says, I understand what he says about the rule of Chief Whips and what might have happened in the past, but the world does move on a little bit, Mr Speaker, and it's not for me to stand here and to answer every point that he made because the Chief Whip is more than capable of fighting her own corner [_hear hear from female MPs_]. If he's suggesting that this should extend from being the Chief Whip being interviewed to the Leader of the House perhaps being interviewed, then I await offers with keenness, Mr Speaker, but I think in my case it would be less _Vogue_ and probably more _Exchange and Mart_.
+
+-----
+
+[BMQs]
+
+BMQs tracker of how many of Shadow LotH questions the LotH answers: 0 questions
+
+[Happened at 10:30](https://parliamentlive.tv/event/index/6411a9c4-b79a-4598-bc34-e7f88c42348d?in=10:30:22). [Hansard](https://hansard.parliament.uk/commons/2026-11-19/debates/89A0C295-273F-42B9-9910-B23D8F88DE68/BusinessOfTheHouse).
+
+*(Business Questions main exchange. `Q`s by Jesse Norman, answers by Alan Campbell. `REMARK`s are not questions and do not count for the tracker.)*
+
+#### (1) 📜 REMARK: Update on the scotgov ghost workers
+
+> **NORMAN:** I'm pleased to report, Mr Speaker, that the Scottish Government has now responded to public concern about the annual cost of its hundreds of jobless employee ghost workers. Its position, formally set out this week by Ivan McKee, the SNP's Minister for public sector reform, is that it has no idea how much they cost, no plans to find out, and no intention of changing the policy.
+
+#### (2) 📜 REMARK: Chief Whip's Vogue interview
+
+> **NORMAN:** Mr Speaker, there is hardly a more hallowed convention of this House than the code of omerta, the vow of silence which binds the Whips' offices. Don Corleone himself would pale to think of the methods deployed over the years in order to enforce it. When Gyles Brandreth published a book aptly named _Breaking the Code_ about his time as a Whip, he received a letter with a black spot the following day. So I was rather surprised to hear about an interview given to none other than _Vogue_ magazine this month by the new Labour Chief Whip.
+
+> In it we learn that she loves to collect clothes from the Paris fashion houses _Courage_ and _Pierre Cardin_. Brilliant, one might think, and in no way a parody of socialism. She ran off to the Left Bank when she was 17 in order, as she put it, to become André Breton of the surrealist. Breton's mantra was of course that, and I quote, "the simplest surrealist art consists of dashing down the street, revolver in hand, and firing blindly into the crowd," which explains rather a lot. But after a year, she said, of living off cheese and wine in France, the Chief Whip says she felt ill, perhaps not very surprisingly, something she attributes to never looking at a vegetable. Some might say, I couldn't possible comment, that she addressed this problem when she joined the Labour party shortly thereafter. [..]
+
+> Faithful to André Breton's mantra, she barely became an MP just two years ago, before she decapitated the last Prime Minister. Why? Because, in her words, and I quote from the interview, "after a couple of years in Government, people came away thinking 'what is happening to us? We're just more skint.'" The Labour party, as she says, needed to be saved. I can hardly put it better myself, Mr Speaker, except I'd say the country needs to be saved from the Labour party.
+
+> The Chief Whip ends her interview in _Vogue_ by saying "I said all that stuff before about teambuilding, but I'm not going to take any (expletive deleted) and I don't (expletive deleted) about." A bit panicky, you might think, but at least a bit more on-message for the Whips' office.
+
+> Mr Speaker, the modern art of spinning was invented by a vastly lesser A. Campbell, Alistair Campbell, under Tony Blair. But in the Leader's 50 years as Deputy and then Chief Whip, I'm bound to ask him for his views on this topic. Does this interview mark a new direction of spin from the Labour party? Instead of the dark arts, can we now expect some salacious tidbits from the Deputy Chief Whip in _Cosmo_ or _Grazia_ magazine, or perhaps a pearl-clutching confessional from the Leader himself in the pages of _HELLO!_ magazine? Mr Speaker, instead of my asking for a debate, perhaps we could all ask the Labour Chief Whip for what she might call an expletive-deleted period of silence.
+
+→
+
+> **CAMPBELL:** I thought it was a rather good interview actually, and set out not simply what a thoroughly decent individual person she is, but also what a fantastic politician she is too, and I think I understand what he says, I understand what he says about the rule of Chief Whips and what might have happened in the past, but the world does move on a little bit, Mr Speaker, and it's not for me to stand here and to answer every point that he made because the Chief Whip is more than capable of fighting her own corner [_hear hear from female MPs_].
+
+> If he's suggesting that this should extend from being the Chief Whip being interviewed to the Leader of the House perhaps being interviewed, then I await offers with keenness, Mr Speaker, but I think in my case it would be less _Vogue_ and probably more _Exchange and Mart_.
+
+-----
+
+#### ∗ ∗ ∗
+
+- Tributes to two former MPs who died recently, David Evennett and John Pardoe, and to Lord Davies of Oldham.
+    + "David in particular will be remembered with huge affection by many colleagues, having only stepped down in 2024." (Norman)
+    + "[David] served as a Conservative Whip in Opposition and in Government, in addition to being a vice chairman of the party. I found him, Mr Speaker, a worthy adversary as a Whip. He was always good company, and he was, in my view, and in the view of many others, a genuine and caring man." (Campbell)
+- "I want to welcome home the crew of _HMS Vengeance_ following their record-breaking 217-day submerged deployment. And to put that into context, Mr Speaker, if the crew were to take the same deployment today, they wouldn't return until the 24th of June 2027. Spending 7 months beneath the surface as a submariner takes extraordinary professionalism, quiet resilience, and personal sacrifice, and also, I have to say, the silent sacrifice of their families. So I just want to place on record my thanks, and I'm sure the thanks of every Member of the House, to the members and their families of the 140-strong crew for enduring to keep the UK safe." (Campbell)
+- "[A]n issue frequently raised with me during these sessions is access to banking services. Following the review conducted by Richard Lloyd this week, we announced that we're bringing forward new legal protections through the Financial Services and Markets Bill to protect access to the essential face-to-face banking services that many of our constituents rely on." (Campbell)
+- "Another matter often raised with me is the feudal leasehold system, and last week we acted to protect leaseholders by introducing regulations that will improve the fairness and transparency of service charges. And today we're introducing the Commonhold and Leasehold Reform Bill. The Bill will deliver a revitalised commonhold model, much needed leasehold reform, and fairer rules for estate rent charges." (Campbell)
+
+-----
+
+[Spreadsheet](https://docs.google.com/spreadsheets/d/1bfMFJBynwUYCjbNI-F_FR9vbvz5fAf_zwecvlZEAQjI)
+
+gta
 
 {% include fin.html %}

@@ -3,7 +3,7 @@ layout: post
 title:  "Phrases françaises"
 date:   2026-01-01
 converted_date: 2026-01-17 02:39
-modified_date: 2026-11-05 13:11
+modified_date: 2026-11-18 14:00
 categories: lang
 lang: fr
 ---
@@ -1380,5 +1380,11 @@ quant à justesse, ça me plaît bien, pourquoi pas parfaite justesse, mais je p
 
 § 2026-11-05
 - on va faire un scrutin public, comme ça on aura le cœur net ([Clémence Guetté 4:25:36](https://www.youtube.com/watch?v=QSniIbHofDE))
+
+§ 2026-11-15
+- Je suis désolé. Je crains d'avoir effacé le système de fichiers de ces serveurs et leurs sauvegardes. Je constate maintenant que je n'ai pas isolé le réseau comme vous l'aviez demandé. Veuillez restaurer à partir de la sauvegarde. (traduction automatique de [Automatic-Prompt-250](https://www.reddit.com/r/sysadmin/comments/1xuqcwp/not_looking_good_recent_ms_update/19sjnww31hurn/) faisant semblant d'être une ia)
+
+§ 2026-11-18
+- suffrage exprimé : 97, seuil de trois cinquièmes des suffrages exprimés : 59, pour : 39, contre : 58. compte tenu de ces résultats, la commission ne s'oppose pas à la proposition de nomination. ([Florent Boudié 1:26:17](https://www.youtube.com/watch?v=Qj-s97uSX8g))
 
 {% include fin.html %}

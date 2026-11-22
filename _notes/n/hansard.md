@@ -2,7 +2,7 @@
 layout: post
 title: Hansard spelling
 date: 2026-04-05 21:36
-modified_date: 2026-07-09 16:53
+modified_date: 2026-11-19 14:10
 categories: ukpol
 lang: en
 ---
@@ -72,6 +72,8 @@ lang: en
   + a local public accounts committee model[^a-committee]
   + Select Committee meetings
   + the Committee's ongoing work
+- Whips' offices[^whips-offices]
+- the Minister for public sector reform at the Cabinet Office[^public-sector-reform]
 - winter fuel payment[^winter-fuel-payment]
 - Republican[^republican]
 - Nolan principles[^nolan-principles]
@@ -120,5 +122,7 @@ lang: en
 [^palace]: [2026-06-04](https://hansard.parliament.uk/commons/2026-06-04/debates/90337D84-C733-42DE-A121-43AD0FE7E35F/BusinessOfTheHouse)
 [^congov]: [2026-06-11](https://hansard.parliament.uk/commons/2026-06-11/debates/3EDFEB51-5B98-45DB-9B2F-655E877DDDCA/BusinessOfTheHouse)
 [^shadl]: [2026-07-09](https://hansard.parliament.uk/commons/2026-07-09/debates/7D1C451C-563A-49E5-95BE-4F1EDECA7B69/BusinessOfTheHouse)
+[^whips-offices]: [2026-02-27](https://hansard.parliament.uk/Lords/2026-02-27/debates/5774BC3C-AC0F-4C1D-A78B-5BFD58960E6A/ArrangementOfBusiness)
+[^public-sector-reform]: [2025-02-25](https://hansard.parliament.uk/Commons/2025-02-25/debates/b15da1d4-038d-47aa-b5f0-41f88d6d59d4/PublicAuthorities(FraudErrorAndRecovery)Bill(SecondSitting))
 
 {% include fin.html %}

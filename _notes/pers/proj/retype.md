@@ -2,7 +2,7 @@
 layout: post
 title:  "retype"
 date:   2026-01-21 03:05
-modified_date: 2026-09-11 11:46
+modified_date: 2026-11-20 20:44
 categories: projet
 lang: fr
 ---
@@ -132,5 +132,8 @@ lang: fr
 
 § 2026-09-11
 - plusieurs book views en même temps pour pouvoir lire 2+ livres en même temps
+
+§ 2026-11-20
+- traduction automatique basculable ou affichée séparément comme l'extension navigateur TWP
 
 {% include fin.html %}
