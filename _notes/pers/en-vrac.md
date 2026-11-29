@@ -3,7 +3,7 @@ layout: post
 title:  "Idées en vrac"
 date:   2026-01-13
 converted_date: 2026-01-17 02:46
-modified_date: 2026-11-14 21:00
+modified_date: 2026-11-25 22:25
 categories: flou
 lang: fr
 ---
@@ -421,6 +421,8 @@ La plupart de ces idées sont tarées mais je n'y peux rien
   + https://github.com/FyorDev/PureRef-format
   + https://github.com/lettucegoblin/AnimRef
   + 2026-11-14 possibilité de fournir des liens, garder en cache les images mais vérifier de temps en temps les liens et prévenir quand ils ne sont plus accessibles
+  + 2026-11-25 puis les fichiers de sauvegarde vont être lisible avec les liens pour pouvoir les committer par exemple dans un dépôt git et transférer à un autre ordi facilement sans devoir transférer bcp de données. le logiciel va garder les images sur disque en cache mais aussi scanner en arrière-plan et avertir si elles ne sont plus en ligne. dans ce cas on pourrait les remplacer avec une autre source ou mettre en ligne nous-mêmes l'image en cache pour qu'elle ne disparait pas de l'internet
+  + problème de sécurité dû au contact avec les serveurs ? surtout que j'ai pensé l'écrire en C avec prise en charge des anciens systèmes d'exploitation
 - [gh] images/gifs des projets sur gh readme
   + comme https://github.com/lettucegoblin
 

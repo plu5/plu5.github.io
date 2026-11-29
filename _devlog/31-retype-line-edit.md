@@ -2,7 +2,7 @@
 layout: post
 title: 31 — retype line edit UX
 date: 2026-09-22 13:12
-modified_date: 2026-11-07 12:04
+modified_date: 2026-11-28 09:39
 categories: retype
 lang: en
 redirect_from: /devlog/31
@@ -107,10 +107,14 @@ Commit for now and test build on different platforms.
 Idea for diagnosing this further: try to make a MWE (a simple standalone pyqt script that reproduces the issue)
 
 ## Attempts to fix text showing under
+In the builds the text doesn't show under the line edit, but it still shows in the area between it and the browse button if the text is long enough. The line edit and button are in a QWidget. Maybe the background of it is transparent by default and there is a setting to make it opaque?
+
+`self.setAutoFillBackground(True)` in PathSelector seems to do it.
 
 notes to self / ideas:
 - signal on path selector to emit at the end of browse that can be connected to to close the editor after browse to solve the manual confirm issue
-- research qlistview delegate editor line edit transparent (can see beneath it)
+- keybind enter to open editor (esc already exits it). though at least it is still possible with keyboard interface by tabbing to the edit button
+- ^ and search this because surely others will have had this problem?
 
 {% include fin.html %}
 

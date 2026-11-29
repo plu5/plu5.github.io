@@ -2,12 +2,13 @@
 layout: post
 title:  "retype"
 date:   2026-01-21 03:05
-modified_date: 2026-11-20 20:44
+modified_date: 2026-11-28 16:25
 categories: projet
 lang: fr
 ---
 ## Sélection
 - id:re2 hack insertion C-S-u sans ibus/fcitx
+- id:re-10 conf intervalle de autosave où 0 veut dire désactiver cette fonctionnalité
 
 ## Notes
 ### Avant une release
@@ -135,5 +136,13 @@ lang: fr
 
 § 2026-11-20
 - traduction automatique basculable ou affichée séparément comme l'extension navigateur TWP
+
+§ 2026-11-22
+- [conf] délai avant d'ouvrir un livre (contournement pour le problème de centrage)
+  + évidemment pas idéal mais mieux ça que rien ?
+- advanceline argument négatif
+
+§ 2026-11-28
+- recentrer le curseur quand on change la taille de la fenêtre ? ça risque d'être pas souhaitable / agaçant. ptet comme option de configuration
 
 {% include fin.html %}

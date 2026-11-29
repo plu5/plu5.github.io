@@ -3,7 +3,7 @@ layout: post
 title:  "Phrases françaises"
 date:   2026-01-01
 converted_date: 2026-01-17 02:39
-modified_date: 2026-11-18 14:00
+modified_date: 2026-11-28 12:14
 categories: lang
 lang: fr
 ---
@@ -1386,5 +1386,13 @@ quant à justesse, ça me plaît bien, pourquoi pas parfaite justesse, mais je p
 
 § 2026-11-18
 - suffrage exprimé : 97, seuil de trois cinquièmes des suffrages exprimés : 59, pour : 39, contre : 58. compte tenu de ces résultats, la commission ne s'oppose pas à la proposition de nomination. ([Florent Boudié 1:26:17](https://www.youtube.com/watch?v=Qj-s97uSX8g))
+
+§ 2026-11-23
+- C'est bon, il faut que je recale mon rythme de sommeil, de toute façon. (tout est chimie dans notre vie c1)
+
+§ 2026-11-28
+- il sent vaciller cette jeunesse, cette bonne humeur, cette aptitude à rebondir, cette confiance profonde qu'il faisait naguère à la vie, à la société des hommes, à la providence d'un dieu lointain mais raisonnable et juste. (candide pocket classiques 1998 préface)
+- loin aussi de se laisser entraîner vers les abîmes (^)
+- La guerre se déchaîne à nouveau et, pendant sept ans, ensanglante toute l'Europe. (^)
 
 {% include fin.html %}
