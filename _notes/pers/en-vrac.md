@@ -3,7 +3,7 @@ layout: post
 title:  "Idées en vrac"
 date:   2026-01-13
 converted_date: 2026-01-17 02:46
-modified_date: 2026-11-25 22:25
+modified_date: 2026-12-03 08:26
 categories: flou
 lang: fr
 ---
@@ -531,5 +531,14 @@ La plupart de ces idées sont tarées mais je n'y peux rien
 § 2026-11-13
 - [art] 3d fanart
 - [art] 3d jrm allongé au parlement
+
+§ 2026-11-29
+- [soft] séquenceur simple et rapide à lancer qui sauvegarde automatiquement quand on le ferme et charge quand on le lance (pas besoin d'ouvrir manuellement un projet)
+
+§ 2026-12-01
+- [soft] braille logiciel dédié pour pouvoir dessiner plus fluidement
+
+§ 2026-12-02
+- [art] insectes de taille géante dans un domicile
 
 {% include fin.html %}

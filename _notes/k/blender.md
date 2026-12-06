@@ -2,7 +2,7 @@
 layout: post
 title: Blender
 date: 2026-05-17 16:39
-modified_date: 2026-08-03 01:50
+modified_date: 2026-12-04 06:56
 categories:
 lang: fr
 ---
@@ -10,6 +10,7 @@ lang: fr
 ## Raccourcis "Blender"
 - navigation : bouton souris milieu + rien/maj/ctrl
 - vues orthographiques : alt + pivoter
+- mode interface cachée : C-M-espace
 - transformations : g/s/r/rr
   + + ctrl snap
   + x/y/z verrouiller sur une axe

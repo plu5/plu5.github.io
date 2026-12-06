@@ -3,7 +3,7 @@ layout: post
 title:  "Phrases françaises"
 date:   2026-01-01
 converted_date: 2026-01-17 02:39
-modified_date: 2026-11-28 12:14
+modified_date: 2026-12-04 06:09
 categories: lang
 lang: fr
 ---
@@ -1394,5 +1394,17 @@ quant à justesse, ça me plaît bien, pourquoi pas parfaite justesse, mais je p
 - il sent vaciller cette jeunesse, cette bonne humeur, cette aptitude à rebondir, cette confiance profonde qu'il faisait naguère à la vie, à la société des hommes, à la providence d'un dieu lointain mais raisonnable et juste. (candide pocket classiques 1998 préface)
 - loin aussi de se laisser entraîner vers les abîmes (^)
 - La guerre se déchaîne à nouveau et, pendant sept ans, ensanglante toute l'Europe. (^)
+
+§ 2026-11-30
+- moi, je tiens à saluer le travail du rapporteur, parce qu'il a trouvé un chemin de crête sur cette question. ([Erwan Balanant](https://www.youtube.com/watch?v=vlcDyrE7O0I) 2h30)
+
+§ 2026-12-01
+- travallait qui pouvait, personne ne s'etendait, personne ne commandait (candide c5)
+- Le trait de David B., hérité de la gravure et d’un symbolisme revendiqué, a toujours su donner corps aux visions et aux hantises, de _L’Ascension du Haut Mal_ à ses récits oniriques assumés ([Stéphane Grobost](https://www.actuabd.com/L-Asile-du-Havre-le-chemin-oublie-39371))
+
+§ 2026-12-03
+- l'un pour avoir parlé, et l'autre pour avoir écouté avec un air d'approbation (candide c6)
+- tous deux furent menés séparément dans des appartements d'une extrême fraîcheur, dans lesquels on n'était jamais incommodé du soleil (^)
+- vous avez parlé de réactionnaire, bon. j'ai un peu cette phrase de durand[?] qui dit que le réactionnaire c'est quelqu'un qui nous fait prendre des vessis pour des lanternes. ([Vincent Ledoux](https://www.youtube.com/watch?v=sd2xA9HECaQ) 1h13)
 
 {% include fin.html %}

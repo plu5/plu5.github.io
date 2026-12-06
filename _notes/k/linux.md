@@ -2,7 +2,7 @@
 layout: post
 title:  "Notes Linux"
 date:   2026-01-16 22:01
-modified_date: 2026-11-13 11:34
+modified_date: 2026-11-30 00:38
 categories: os
 lang: fr
 ---
@@ -280,6 +280,7 @@ Il y a heredocs (`<<`) mais pas de herestrings (`<<<`)
 [wiki](https://wiki.archlinux.org/title/Pacman_(Fran%C3%A7ais))
 - `sudo pacman -S paquet1 paquet2 ...` : installer
 - `sudo pacman -R paquet1` : supprimer
+  + `-Rs` et les dépendances sauf celles requises par d'autres paquets ou installées explicitement
 - `pacman -Qe` : afficher les paquets qu'on a installé explicitement. sans le `e` pour afficher tout.
 - `pacman -Qi [nom]` : afficher des informations sur un paquet, notamment ses dépendances. `-Ql` pour afficher les fichiers. `-Qk` pour afficher le nombre de fichiers.
 - `pacman -Qm` : afficher les paquets étrangers (AUR)

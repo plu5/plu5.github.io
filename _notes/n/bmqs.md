@@ -3,7 +3,7 @@ layout: post
 title: BMQs
 date: 2026-01-08
 conversion_date: 2026-02-06 00:05
-modified_date: 2026-11-29 05:14
+modified_date: 2026-12-04 03:38
 categories: ukpol
 lang: en
 ---
@@ -3231,5 +3231,111 @@ Paul Holmes standing in for Norman. "He is the fourth Tory spokesperson I faced 
 [Spreadsheet](https://docs.google.com/spreadsheets/d/1bfMFJBynwUYCjbNI-F_FR9vbvz5fAf_zwecvlZEAQjI)
 
 this week, what's occupying ukpol is "bomboclat wallahi" video in front of no 10 controversy
+
+## 2026-12-03
+european partnership bill 2nd reading, restoration and renewal debate, con opposition day, global fight against hiv debate, impact of energy policy on the uk economy debate.
+highways financing bill remaining stages, commonhold and leasehold reform bill 2nd reading, civil aviation consumer protection and regulatory reform bill remaining stages, con half-day opposition day, matters to be raised before christmas ajournment debate.
+christmas recess conclusion of business thu 7th dec, return tue 5th jan.
+
+norman:
+- i thank the leader very much for the business.
+- I hope I may start by saluting the genius of Michael Caine. I will spare the House any attempts at corny jokes or accents, we have a lot of those already. Let me simply say he was one of the all-time greats.
+- I saw the Leader having a bit of banter last week at the fine work being done at this despatch box by my hon. Friend the member for Hamble Valley (Paul Holmes). I know the Leader's a football fan, so let me reassure him that on our side of the House, like the Dutch 1974 world cup team, we play total football. [silence for a few seconds, then room bursts into loud laughter]. i would hesitate to compare myself to Johan Cruyff, let alone on the football pitch, but let me say this: every Cruyff should have such a Neeskens van Hanegem or Krol. but unlike them, of course, we also have our Beckenbauer if needed.
+- The Prime Minister has at last started to raise the alarm about AI. I doubt if there was a Member of this House who doesn't use it now routinely in their work, but as well as its serious security implications, it is changing the work of MPs and, of course, of their staff, often in quite adverse ways. I request a debate in Government time for us all to discuss these issues with what little natural intelligence is left to us.
+- otherwise, I want to ask the Leader of the House about the European Partnership Bill, which we debate for the first time on Monday. These are early days, but as I read it, the Bill poses some very serious threats to the workings of Parliament, and I think it's important to be clear with the House what is at stake in this piece of legislation. At first glance, it is simply legislation to implement two international agreements, but actually it's far more than that. I know the Leader Of the House cares a great deal about constitutional issues, so I hope in his response he'll engage seriously with these problems, and if need be, return to them outside this House. First of all, the Bill provides for externally-determined law to take precedence over existing and even future Acts of Parliament, unless Parliament makes specific provision to the contrary. Secondly, it provides for so-called dynamic alignment, whereby changes to European legislation can take effect in our domestic law without any further approval by Parliament. Third, it requires our courts to follow applicable European Court of Justice jurisprudence, including future judgements of that court. Fourth, it accords adopted instruments the status of primary legislation for the purposes of the Human Rights Act, without requiring the normal parliamentary scrutiny of such legislation. Fifth, it confers extensive Henry VIII powers on Ministers, including powers to legislate beyond what is necessary to discharge our international obligations. Sixth and finally, it amends all three devolution settlements, imposing new legal restrictions on devolved legislative competencies. But perhaps the most constitutionally-significant provision is clause 11, which allows this machinery to be extended to future international agreements by Order in Council, subject to affirmative resolutions, but without any further primary legislation required. The House is therefore being asked to agree not just to a series of constitutional changes, but to a mechanism for making further such changes, and then placing that mechanism firmly in the hands of Government. And if Back Benchers feel that's ok for this Government, let them reflect on potential future governments. As far as I'm aware, there is no specific precedent for the combination, breadth, and prospective application of the measures contained in this Bill, including in previous EU-related legislation.
+- The Leader knows that whatever our political differences, we all have a collective responsibility to safeguard the legislative authority of this House, and to ensure that any delegation of that authority is appropriate. So I would therefore ask him three questions: does he recognise this as a bill of fundamental constitutional significance, will he guarantee that we will be given sufficient opportunity to scrutinise this legislation in Committee of the whole House, and will he ask Ministers to make early statements in both Houses as to precisely how Parliament is going to scrutinise these agreements, future agreements, and the legislation to which they will give rise?
+
+campbell:
+- thank you very much indeed, madam deputy speaker. and first of all before i respond to the right hon. gentleman's comments, i want to start by wishing everyone a happy saint andrew's day for earlier this week.
+- on the matter of sir michael caine, i join the whole house and the shadow leader in honouring the life and career of sir michael caine, who sadly passed away this week. I should say, for those of us from the north-east he will forever be remembered as Jack Carter in Get Carter in 1971. But he had an extraordinary film career, and we extend our condolences to his family and friends.
+- i know the whole house, madam deputy speaker, will also wish to join me in paying tribute to the former mp for lincoln, sir kenneth carlisle; the former mp for bury and radcliffe, frank white; and the former justice minister, lord bellamy, who recently passed away. my thoughts are with their families and friends at this time, to whom i send my sincere condolences.
+- madam deputy speaker, the house is getting into festive spirits this week. Christmas trees have arrived across the estate, including one in New Palace Yard, sourced from Kielder forest in Northumberland, something which I am particularly proud of as a north-east MP. and on saturday we have small business saturday, and i hope that members on all sides of the house will be supporting the UK's 5.6 millions small businesses for small business saturday. the festive trading period is critical for many small businesses, and i wish them all a hugely successful christmas period.
+- and on other matters, an issue which i know has been raised previously with me in these sessions is ticket touting, and this week the government announced that we're bringing forward legislation to ban ticket touting and prohibit the resale of tickets for profit across live events. we are determined, madam deputy speaker, to put fans first, crack down on unfair practices, and help ease the cost of living for families right across the UK.
+- let me turn to the issues that the shadow leader raised. and perhaps a word of advice, if we'd spoken previously to this [?] in terms of the team that he supports and the team that i support, it's probably better if we just don't discuss football currently, but i should say, because i know he's a man united supporter, he is in... he is in particular need of hope at this time of year.
+- the prime minister-- on AI the Prime Minister is acutely aware of AI, has been acutely aware of AI, but what we all have to accept is that this is a fast-moving situation, and therefore I would offer three things that we are already doing. We have an AI Minister around the Cabinet table; there will be, after a decision by the Prime Minister, a new Cabinet Committee on AI; and we will also put AI at the heart of the UK's G20 presidency next year. We are in a unique position, I think, as an honest broker, to help to drive this work forward, and the PM is absolutely committed to it.
+- On the very serious matter of the European Partnership Bill, and I do take the right hon. Gentleman's comments and concerns seriously, there will be adequate time for debate on what is a major Bill. That is a matter for the usual channels to decide how that will happen, but I think he's not far wrong when he talks about having adequate time on the floor of the House. He raises serious questions, because this is a serious matter, and there are issues in the Bill which will be contentious, but I disagree with him slightly, Madam Deputy Speaker, because actually the process envisaged isn't that different from the way that his Government dealt with European matters. But he will have every opportunity and Members opposite will have every opportunity to raise those concerns in the Second Reading next week, and then when we get into the Committee stage of that.
+- it is-- he talks about powers in the Bill, and it is challenging, because this in a sense is the first step in improving our relationship with Europe after a disastrous Brexit deal by the party opposite when they were in government. And it is a moving situation, and so it's a question of whether or not you have the powers to deal with each of these changes as they arise, or whether you take, if you like, a generic universal power which allows you to deal with them as you know the relationship will develop.
+- And finally, on the question of scrutiny, I take these matters very seriously indeed, I know that Members are asking whether or not we need to return to the days of the European Scrutiny Committee, I'm giving that scrutiny, Madam Deputy Speaker, and I hope to return to the House in the future with some news on that matter.
+
+-----
+
+[BMQs]
+
+BMQs tracker of how many of Shadow LotH questions the LotH answers: **1/1 answered**
+
+[Happened at 10:37](https://parliamentlive.tv/event/index/65637fbb-970e-4322-9486-90e12d9183bb?in=10:37:00). [Hansard](https://hansard.parliament.uk/commons/2026-12-03/debates/C790094E-9D38-421A-8534-4B2C47176072/BusinessOfTheHouse).
+
+*(Business Questions main exchange. `Q`s by Jesse Norman, answers by Alan Campbell. `REMARK`s are not questions and do not count for the tracker.)*
+
+#### (1) 📜 REMARK: Football (?)
+
+> **NORMAN:** I saw the Leader having a bit of banter last week at the fine work being done at this despatch box by my hon. Friend the member for Hamble Valley (Paul Holmes). I know the Leader's a football fan, so let me reassure him that on our side of the House, like the Dutch 1974 world cup team, we play total football. [*silence for a few seconds, then laughter*]. I would hesitate to compare myself to Johan Cruyff, let alone on the football pitch, but let me say this: every Cruyff should have such a Neeskens van Hanegem or Krol. but unlike them, of course, we also have our Beckenbauers if needed.
+
+→
+
+> **CAMPBELL:** [I]n terms of the team that he supports and the team that I support, it's probably better if we just don't discuss football currently, but I should say, because I know he's a Man United supporter, he is in particular need of hope at this time of year.
+
+Maybe this was supposed to be a follow-up to Campbell last week making jokes about Holmes standing in for Norman ("I saw the other Deputy Chief Whip looking at him wondering where this is all going to end, because there is a bit of a revolving door on the other side", "given his meteoric rise, he may well be leading for the Opposition in that debate as the new Secretary of State", and he may have said something about football), Conservative MPs changing positions compared to the players in total football changing roles (which was, for a time, an effective strategy)
+
+#### (2) 📜 REMARK: AI
+
+> **NORMAN:** The Prime Minister has at last started to raise the alarm about AI. I doubt if there was a Member of this House who doesn't use it now routinely in their work, but as well as its serious security implications, it is changing the work of MPs and, of course, of their staff, often in quite adverse ways. I request a debate in Government time for us all to discuss these issues with what little natural intelligence is left to us.
+
+→
+
+> **CAMPBELL:** [T]he Prime Minister is acutely aware of AI, has been acutely aware of AI, but what we all have to accept is that this is a fast-moving situation, and therefore I would offer three things that we are already doing. We have an AI Minister around the Cabinet table; there will be, after a decision by the Prime Minister, a new Cabinet Committee on AI; and we will also put AI at the heart of the UK's G20 presidency next year. We are in a unique position, I think, as an honest broker, to help to drive this work forward, and the PM is absolutely committed to it.
+
+#### (3) ✔️ Q1: Will we have enough opportunity to scrutinise the European Partnership Bill?
+
+> **NORMAN:** I want to ask the Leader of the House about the European Partnership Bill, which we debate for the first time on Monday. These are early days, but as I read it, the Bill poses some very serious threats to the workings of Parliament, and I think it's important to be clear with the House what is at stake in this piece of legislation.
+
+> At first glance, it is simply legislation to implement two international agreements, but actually it's far more than that. I know the Leader Of the House cares a great deal about constitutional issues, so I hope in his response he'll engage seriously with these problems, and if need be, return to them outside this House.
+
+> First of all, the Bill provides for externally-determined law to take precedence over existing and even future Acts of Parliament, unless Parliament makes specific provision to the contrary.
+
+> Secondly, it provides for so-called dynamic alignment, whereby changes to European legislation can take effect in our domestic law without any further approval by Parliament.
+
+> Third, it requires our courts to follow applicable European Court of Justice jurisprudence, including future judgements of that court.
+
+> Fourth, it accords adopted instruments the status of primary legislation for the purposes of the Human Rights Act, without requiring the normal parliamentary scrutiny of such legislation.
+
+> Fifth, it confers extensive Henry VIII powers on Ministers, including powers to legislate beyond what is necessary to discharge our international obligations.
+
+> Sixth and finally, it amends all three devolution settlements, imposing new legal restrictions on devolved legislative competencies.
+
+> But perhaps the most constitutionally-significant provision is clause 11, which allows this machinery to be extended to future international agreements by Order in Council, subject to affirmative resolutions, but without any further primary legislation required. The House is therefore being asked to agree not just to a series of constitutional changes, but to a mechanism for making further such changes, and then placing that mechanism firmly in the hands of Government. And if Back Benchers feel that's ok for this Government, let them reflect on potential future governments.
+
+> As far as I'm aware, there is no specific precedent for the combination, breadth, and prospective application of the measures contained in this Bill, including in previous EU-related legislation.
+
+> The Leader knows that whatever our political differences, we all have a collective responsibility to safeguard the legislative authority of this House, and to ensure that any delegation of that authority is appropriate. So I would therefore ask him three questions: does he recognise this as a bill of fundamental constitutional significance; will he guarantee that we will be given sufficient opportunity to scrutinise this legislation in Committee of the whole House; and will he ask Ministers to make early statements in both Houses as to precisely how Parliament is going to scrutinise these agreements, future agreements, and the legislation to which they will give rise?
+
+→
+
+> **CAMPBELL:** On the very serious matter of the European Partnership Bill, and I do take the right hon. Gentleman's comments and concerns seriously, there will be adequate time for debate on what is a major Bill. That is a matter for the usual channels to decide how that will happen, but I think he's not far wrong when he talks about having adequate time on the floor of the House.
+
+> He raises serious questions, because this is a serious matter, and there are issues in the Bill which will be contentious, but I disagree with him slightly, Madam Deputy Speaker, because actually the process envisaged isn't that different from the way that his Government dealt with European matters. But he will have every opportunity and Members opposite will have every opportunity to raise those concerns in the Second Reading next week, and then when we get into the Committee stage of that.
+
+> He talks about powers in the Bill, and it is challenging, because this in a sense is the first step in improving our relationship with Europe after a disastrous Brexit deal by the party opposite when they were in government. And it is a moving situation, and so it's a question of whether or not you have the powers to deal with each of these changes as they arise, or whether you take, if you like, a generic universal power which allows you to deal with them as you know the relationship will develop.
+
+> And finally, on the question of scrutiny, I take these matters very seriously indeed, I know that Members are asking whether or not we need to return to the days of the European Scrutiny Committee, I'm giving that scrutiny, Madam Deputy Speaker, and I hope to return to the House in the future with some news on that matter.
+
+-----
+
+#### ∗ ∗ ∗
+
+- Tributes to Michael Caine
+    + "I hope I may start by saluting the genius of Michael Caine. I will spare the House any attempts at corny jokes or accents, we have a lot of those already. Let me simply say he was one of the all-time greats." (Norman)
+    + "I should say, for those of us from the north-east he will forever be remembered as Jack Carter in _Get Carter_ in 1971. But he had an extraordinary film career, and we extend our condolences to his family and friends." (Campbell)
+- Former politicians who passed away: Kenneth Carlisle (Lincoln), Frank White (Bury and Radcliffe), Lord Bellamy (justice under-secretary from the Lords)
+- Christmas trees arrived
+    + "including one in New Palace Yard, sourced from Kielder forest in Northumberland, something which I am particularly proud of as a north-east MP." (Campbell)
+- Small Business Saturday this Saturday
+- Govt bringing forward legislation to prohibit resale of tickets (ticket touting)
+
+-----
+
+[Spreadsheet](https://docs.google.com/spreadsheets/d/1bfMFJBynwUYCjbNI-F_FR9vbvz5fAf_zwecvlZEAQjI)
+
+this week, what's occupying ukpol is libdems technologically-naïve comments about nvidia and cybersecurity
 
 {% include fin.html %}
