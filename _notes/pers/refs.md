@@ -2,7 +2,7 @@
 layout: post
 title: Notes et références pour mes "œuvres"
 date: 2026-10-27 07:57
-modified_date: 2026-12-05 21:55
+modified_date: 2026-12-10 06:30
 categories: scratch
 lang: fr
 ---
@@ -57,6 +57,11 @@ idées :
 ## pasparl
 2026-12-04
 
+- [parliamentlive 25 nov 2026 14:58](https://parliamentlive.tv/Event/Index/140fde88-4275-44dc-b399-f1165c185f07)
+- [hansard](https://hansard.parliament.uk/commons/2026-11-25/debates/60BB272E-12A5-42F6-A4D9-677B3D516EB9/RestorationAndRenewalOfThePalaceOfWestminster)
+- [parliamentlive 8 dec 2026 15:24](https://parliamentlive.tv/Event/Index/35eed1d2-c6e2-4cf4-a4f7-e308a75b1252)
+
+cases
 - le palais de westminster, cieux gris, gothique. boîte explicative "le palais de westminster doit être restauré. c'est très compliqué et personne n'y comprend rien."
 - intérieur, débat. norman "monsieur speaker, pour cette somme, on pourrait restaurer une notre-dame chaque semaine"
 - "pendant un an."

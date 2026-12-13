@@ -2,23 +2,23 @@
 layout: post
 title: Livres finis
 date: 2026-09-18 00:15
-modified_date: 2026-11-25 13:26
+modified_date: 2026-12-10 04:56
 categories: suivi
 lang: fr
 ---
 
 ## Par date de fin de lecture
 § 2026-09-09
-- [en] _The Strange Case of Dr. Jekyll and Mr. Hyde_
+- [en] _The Strange Case of Dr. Jekyll and Mr. Hyde_ (Robert Louis Stevenson)
 
 § 2026-09-17
-- [fr] _Étudier la physique_ de Clément Moissard
+- [fr] _Étudier la physique_ (Clément Moissard)
 
 § 2026-09-21
 - [fr] _Ne ferme pas les yeux_
 
 § 2026-09-28
-- [fr] _Le Procès_
+- [fr] _Le Procès_ (Franz Kafka)
 
 § 2026-10-18
 - [fr] _Ceux qui naissent_

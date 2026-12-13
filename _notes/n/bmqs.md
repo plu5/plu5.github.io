@@ -3,7 +3,7 @@ layout: post
 title: BMQs
 date: 2026-01-08
 conversion_date: 2026-02-06 00:05
-modified_date: 2026-12-04 03:38
+modified_date: 2026-12-10 15:52
 categories: ukpol
 lang: en
 ---
@@ -3127,6 +3127,9 @@ https://hansard.parliament.uk/commons/2026-11-25/debates/60BB272E-12A5-42F6-A4D9
 
 and that was it for campbell (and norman), it was closed by someone else.
 
+[then on 8 dec there was r and r motion and vote for most of the day https://parliamentlive.tv/Event/Index/35eed1d2-c6e2-4cf4-a4f7-e308a75b1252 15:24, [hansard](https://hansard.parliament.uk/commons/2026-12-08/debates/EE679789-51A4-4E1A-A054-5965ADDFDF66/RestorationAndRenewalOfThePalaceOfWestminster)]
+[16:05 "when this chamber was bombed in 1941, we did not miss a single day commons business". and fawlty towers references. the snp position interesting is to say the least. 16:40 hillier: "it sounds to me like she wants to put a match to the place". another quote by her: "I will be not just retired but dead by the time this is finished, and I was quite young, believe it or not, when it all started."]
+
 ## 2026-11-26
 10:41 tribute to wayne jenkins deputy principal doorkeeper who will retire from the house service on monday. with him standing at the entrance
 
@@ -3337,5 +3340,91 @@ Maybe this was supposed to be a follow-up to Campbell last week making jokes abo
 [Spreadsheet](https://docs.google.com/spreadsheets/d/1bfMFJBynwUYCjbNI-F_FR9vbvz5fAf_zwecvlZEAQjI)
 
 this week, what's occupying ukpol is libdems technologically-naïve comments about nvidia and cybersecurity
+
+## 2026-12-10
+consideration of lord messages to the cybersecurity and resilience network and information systems bill, remaining stages of the highways financing bill, 2nd reading of the commonhold and leasehold reform bill, remaining stages of the civil aviation consumer protection and regulatory reform bill lords, opposition day, general debate on matters to be raised before the christmas ajournment. rise for christmas recess at conclusion of thursday 17th dec, return tuesday 5th jan.
+
+norman:
+- let me start by recognising, again, the almost unimaginable heroism of the three southport school girls honoured this week. but also the heroism of many others affected by the attack; the children, the teachers, the police, emergency services, and others. and above all, the courage and fortitude of the families and loved ones of the victims. i know the house will join me in sending them all our deepest good wishes. [context: three girls present in 2024 southport knife attacks getting medals]
+- The Leader cautioned me last week not to mention football, Mr Speaker. It must be his Midas touch that both our teams won at the weekend after many weeks doing the opposite. i know he's been outed already as a supporter. i will not do that, except to congratulate him on victory in the newcastle derby.
+- This has not been a great fortnight for the Government, Mr Speaker. We've had misogynistic content filmed in Downing Street [bomboclat wallahi?], yet more dither and delay over Rosebank, and an EU Partnership Bill on which the Leader of the Lords has made clear there will be no special scrutiny in her House. In sharp contrast, let it be said, to her insistence on extra EU scrutiny when she was in opposition. So can the Leader update us in his remarks on his plans for scrutiny of this legislation in this House?
+- on a different topic, my county of herefordshire is one the leader knows well, so i know he'll want to press ministers on this question. Why should residents of less-well-off rural counties like Herefordshire be forced to pay more council tax, while their local council receives less central government funding? The Rural Services Network calculates that urban councils get 32% more Government-funded spending power per head, while rural residents pay 17% more council tax per head on their side. Under this Government, that disparity is about to get worse; spending power is set to grow by 20% in urban areas by 2029, and just by 2% in rural areas. Herefordshire council says this redistribution will cut £17.3 million from its central funding by 2029. The rural services delivery grant that it relied on was worth £7 million a year. That was cut in 2024. Labour Ministers then pointed to a £600 million so-called recovery grant, of which Herefordshire received precisely nothing. Our schools are also being short changed; Fairfield High School in Peterchurch is an absolutely fantastic school, but the gap between its dedicated schools grant and comparable schools in major cities is 2,5 to 5 thousand pounds per pupil. Funding parity would mean up to 3 million pounds of extra income a year; that would be transformational for its budget. As it is, Fairfield sports hall looks like something out of the movie Kes. They're so short of space, that some of the students have to eat lunch outside every day. That is quite wrong. Then you have special educational needs. Herefordshire had funding for a new SEND school, that was cut too. Now local special needs children have to travel many miles because there's no suitable school nearby. Unlike adult social care, child social care gets no rural uplift. How can that be right? when assessment-- What assessment have Ministers made of children social care costs in sparse rural counties?
+- And finally, health. The Government's own Chief Medical Officer, Professor Chris Whitty, did his 2026 report on healthcare in rural areas and small towns. He called for a national strategy for rural healthcare, given the extra costs and impacts created by sparsity and low incomes. To be clear, Mr Speaker, I'm not asking the Government to spend more money, but to spend it more fairly. It's the same pattern over and over again; higher costs, but lower funding. Why should people across this country be funded so much worse if they happen to live in rural areas rather than in cities? So I ask, will the Leader arrange a debate on this issue, and will he press Ministers to publish their assessment of what these funding decisions mean for counties like Herefordshire, its council services, its schools, its doctors, its children, and those with special needs?
+
+campbell:
+- can i first of all join with the shadow leader of the house in his remarks about the southport attack and the matter of gallantry honours? and let me say, i thought yesterday at prime minister's questions, which was a characteristically noisy affair, both his leader and mine spoke with great sincerity on these matters, and i pay tribute to them for that.
+- this week i was pleased to see that gallantry honours will be awarded to those who showed, as he said, extraordinary bravery during the terrible events in southport, including three young girls. their incredible courage and selflessness in the face of such danger show the very best of humanity, mr speaker, and we also remember bebe, elsie, and alice, and our thoughts remain with everyone affected by this tragedy.
+- i also want to, before i get on to his remarks, i also want to pay tribute to michael lord, mr speaker, a former MP for central suffolk and north ipswich, and a former and formidable deputy speaker of this place, who has passed away, and i know the thoughts of the house will be with his family and friends at this time.
+- now, on other matters, mr speaker, raised previously with me on these occasions, i just want to mention the mineworkers pension scheme. my party has a long-standing record of fighting for justice for mineworkers, and at the end of last week the chancellor ended the decades-long injustice for former miners with the announcement of an agreement to transfer £1.2 billion to the mineworkers pension scheme. mineworkers and their families have given so much to this country, and it's right that in return we give them the pensions that they deserve.
+- he raises the question of football and the performance of his team and mine, and i was gratified to witness last sunday-- but i have to say, being married to a newcastle united supporter, it's not an easy matter these days, but there we are. and all i would say about the forthcoming busy period of football, and i wish my team well this evening, but a busy period of football for both of our teams over the festive period. i just warn him not to count his chickens before they hatched.
+- in terms of security-- eh, security, scrutiny in the other place, that's a matter for the other place, but he knows my view. I will take seriously the matter of how we scrutinise European matters, should, as I expect, the European Partnership Bill to pass this place. We are finding through the usual channels, I think, an appropriate amount of time for deliberation on that, but there will be issues that we'll need to address going forward, and I said on previous occasions I am open to suggestion on this matter.
+- on the question of his authority, he's absolutely entitled, of course, as other Members are, to raise matters on behalf of his constituents, and I'm sure at this time of year, as councils are looking at funding settlements, there are more than his who are wishing there was more that could be done, but that does reflect the state of the economy that we inherited and we're trying to put right. In the multi-year settlement for Herefordshire, up to £245.2 million in core spending power will happen before 2028-29, and that's an increase of 8.8% since 2024-25, which is the equivalent of 19.9 million, but I do take very seriously the point that he raises about matters affecting rural areas in particular, because I'm sure the same can be made, and I would make the same, for coastal communities as well, because there are similar issues, actually, not least issues that have most effect at particular times of the year, and he lists his concets[?], he will an opportunity to raise these matters, Mr Speaker, because we do expect, as ever, that there will be an opportunity for the House to debate the settlement before it's finally announced in the new year, and I'm sure Labour MPs-- rural MPs, because we've got lots of Labour rural MPs, we will want to be making the case too. But on the general point, and I'll end on this, Mr Speaker, and it is, I think, a serious point: of course every local authority will want to make the case for their own local authority, and what we're trying to do is to get a fairer settlement. And what I mean by that is twofold; to make sure that the money goes to where it is needed-- but I have to say over the years, and I've seen this over the years, we've got to have some agreement on the off-chance that the Government changes in the future, so that we're not swinging backwards and forwards, so that local authorities do have an idea of what the future looks like for them. almost depe-- almost-- whoever is in government at the time. So I think it's about fairness, but it's also about sustainability.
+
+-----
+
+[BMQs]
+
+BMQs tracker of how many of Shadow LotH questions the LotH answers: **2/2 answered** (-)
+
+[Happened at 10:43](https://parliamentlive.tv/event/index/f994d7ea-a02b-4e88-a769-1ea03d24b849?in=10:43:45). [Hansard](https://hansard.parliament.uk/commons/2026-12-10/debates/F50C0203-2AE4-48F7-8009-F25AEECBE44D/BusinessOfTheHouse).
+
+*(Business Questions main exchange. `Q`s by Jesse Norman, answers by Alan Campbell. `REMARK`s are not questions and do not count for the tracker.)*
+
+#### (1) ✔️ Q1: Can he update us on his plans for EU Partnership Bill scrutiny?
+
+> **NORMAN:** This has not been a great fortnight for the Government, Mr Speaker. We've had misogynistic content filmed in Downing Street, yet more dither and delay over Rosebank, and an EU Partnership Bill on which the Leader of the Lords has made clear there will be no special scrutiny in her House. In sharp contrast, let it be said, to her insistence on extra EU scrutiny when she was in opposition. So can the Leader update us in his remarks on his plans for scrutiny of this legislation in this House?
+
+→
+
+> **CAMPBELL:** In terms of scrutiny in the other place, that's a matter for the other place, but he knows my view. I will take seriously the matter of how we scrutinise European matters, should, as I expect, the European Partnership Bill pass this place. We are finding through the usual channels, I think, an appropriate amount of time for deliberation on that, but there will be issues that we'll need to address going forward, and I said on previous occasions I am open to suggestion on this matter.
+
+#### (2) ✔️ Q2: Can we have a debate on funding disparity between urban and rural areas, and can Ministers publish their funding assessment?
+
+> **NORMAN:** The Rural Services Network calculates that urban councils get 32% more Government-funded spending power per head, while rural residents pay 17% more council tax per head on their side. Under this Government, that disparity is about to get worse; spending power is set to grow by 20% in urban areas by 2029, and just by 2% in rural areas.
+
+> Herefordshire council says this redistribution will cut £17.3 million from its central funding by 2029. The rural services delivery grant that it relied on was worth £7 million a year. That was cut in 2024. Labour Ministers then pointed to a £600 million so-called recovery grant, of which Herefordshire received precisely nothing.
+
+> Our schools are also being short changed; Fairfield High School in Peterchurch is an absolutely fantastic school, but the gap between its dedicated schools grant and comparable schools in major cities is £2,500-5,000 per pupil. Funding parity would mean up to £3 million of extra income a year; that would be transformational for its budget. As it is, Fairfield sports hall looks like something out of the movie Kes. They're so short of space, that some of the students have to eat lunch outside every day. That is quite wrong.
+
+> Then you have special educational needs. Herefordshire had funding for a new SEND school, that was cut too. Now local special needs children have to travel many miles because there's no suitable school nearby. Unlike adult social care, child social care gets no rural uplift. How can that be right? What assessment have Ministers made of children social care costs in sparse rural counties?
+
+> And finally, health. The Government's own Chief Medical Officer, Professor Chris Whitty, did his 2026 report on healthcare in rural areas and small towns. He called for a national strategy for rural healthcare, given the extra costs and impacts created by sparsity and low incomes.
+
+> To be clear, Mr Speaker, I'm not asking the Government to spend more money, but to spend it more fairly. It's the same pattern over and over again; higher costs, but lower funding. Why should people across this country be funded so much worse if they happen to live in rural areas rather than in cities?
+
+> So I ask, will the Leader arrange a debate on this issue, and will he press Ministers to publish their assessment of what these funding decisions mean for counties like Herefordshire, its council services, its schools, its doctors, its children, and those with special needs?
+
+→
+
+> **CAMPBELL:** [H]e's absolutely entitled, of course, as other Members are, to raise matters on behalf of his constituents, and I'm sure at this time of year, as councils are looking at funding settlements, there are more than his who are wishing there was more that could be done, but that does reflect the state of the economy that we inherited and we're trying to put right.
+
+> In the multi-year settlement for Herefordshire, up to £245.2 million in core spending power will happen before 2028-29, and that's an increase of 8.8% since 2024-25, which is the equivalent of 19.9 million, but I do take very seriously the point that he raises about matters affecting rural areas in particular, because I'm sure the same can be made, and I would make the same, for coastal communities as well, because there are similar issues, actually, not least issues that have most effect at particular times of the year. [..]
+
+> [H]e will have an opportunity to raise these matters, Mr Speaker, because we do expect, as ever, that there will be an opportunity for the House to debate the settlement before it's finally announced in the new year, and I'm sure Labour MPs--rural MPs, because we've got lots of Labour rural MPs--we will want to be making the case too.
+
+> But on the general point, and I'll end on this, Mr Speaker, and it is, I think, a serious point: of course every local authority will want to make the case for their own local authority, and what we're trying to do is to get a fairer settlement. And what I mean by that is twofold; to make sure that the money goes to where it is needed-- but I have to say over the years, and I've seen this over the years, we've got to have some agreement on the off-chance that the Government changes in the future, so that we're not swinging backwards and forwards, so that local authorities do have an idea of what the future looks like for them, whoever is in government at the time. So I think it's about fairness, but it's also about sustainability.
+
+-----
+
+#### ∗ ∗ ∗
+
+- Tributes to the girls awarded medals and others affected by the Southport knife attack of 2024.
+- Tribute to [Michael Lord](https://en.wikipedia.org/wiki/Michael_Lord), former MP and Deputy Speaker.
+- Football banter that I opted to skip this time. We do learn Campbell's wife is a Newcastle United supporter.
+    + "The Leader cautioned me last week not to mention football, Mr Speaker. It must be his Midas touch that both our teams won at the weekend after many weeks doing the opposite." (Norman)
+- "[A]t the end of last week the Chancellor ended the decades-long injustice for former miners with the announcement of an agreement to transfer £1.2 billion to the Mineworkers Pension Scheme. Mineworkers and their families have given so much to this country, and it's right that in return we give them the pensions that they deserve." (Campbell)
+- It wasn't mentioned, but I can't not note the restoration and renewal debate on Tue ([parliamentlive](https://parliamentlive.tv/Event/Index/35eed1d2-c6e2-4cf4-a4f7-e308a75b1252?in=15:24:00), [Hansard](https://hansard.parliament.uk/commons/2026-12-08/debates/EE679789-51A4-4E1A-A054-5965ADDFDF66/RestorationAndRenewalOfThePalaceOfWestminster)). "I will be not just retired but dead by the time this is finished, and I was quite young, believe it or not, when it all started." (Hillier)
+
+-----
+
+[Spreadsheet](https://docs.google.com/spreadsheets/d/1bfMFJBynwUYCjbNI-F_FR9vbvz5fAf_zwecvlZEAQjI)
+
+q2 he ignored the funding assessment part of the question, but given there will be a debate, "he will have an opportunity to raise these matters" is acceptable maybe
+
+i'm slightly ahead of hansard, it's up but only the business announcement part so far
+
+this week, what's occupying ukpol is bbc funding and hargreaves lansdown cyber attack
+
+and forgot to mention christmas recess again. next week there's another one since it only adjourns at the end of the day.
 
 {% include fin.html %}

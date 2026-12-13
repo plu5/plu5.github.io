@@ -2,7 +2,7 @@
 layout: post
 title: Hansard spelling
 date: 2026-04-05 21:36
-modified_date: 2026-11-19 14:10
+modified_date: 2026-12-10 14:17
 categories: ukpol
 lang: en
 ---
@@ -25,6 +25,7 @@ lang: en
 - Palace[^palace]
 - Government
   + local government
+  + central government
   + incoming government[^incoming-government]
   + in government[^in-government][^chiefs]
   + Governments
@@ -32,6 +33,7 @@ lang: en
   + SNP Government[^chiefs]
   + Conservative Government[^congov] (despite the fact it's talking about a past govt)
   + both of Scotland's Governments[^congov]
+  + Government-funded
 - Parliament
   + parliamentary business
   + parliamentary Session[^chiefs]
