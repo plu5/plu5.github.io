@@ -3,7 +3,7 @@ layout: post
 title: BMQs
 date: 2026-01-08
 conversion_date: 2026-02-06 00:05
-modified_date: 2026-12-10 15:52
+modified_date: 2026-12-17 15:15
 categories: ukpol
 lang: en
 ---
@@ -3426,5 +3426,114 @@ i'm slightly ahead of hansard, it's up but only the business announcement part s
 this week, what's occupying ukpol is bbc funding and hargreaves lansdown cyber attack
 
 and forgot to mention christmas recess again. next week there's another one since it only adjourns at the end of the day.
+
+## 2026-12-17
+W jan 4: debate on ai and cyber resilience, consideration of lords amendments to the courts and tribunal bill, remaining stages of social housing bill.
+W jan 11: consideration in committee of the eu partnership bill day 1, " day 2, remaining stages of the building safety remediation of unsafe cladding etc bill, general debate on regulation of the water industry, general debate on the impact of physical recreation on health and wellbeing.
+
+lamont:
+- can i begin by paying tribute to robin fell, a former principal doorkeeper here in the house of commons, who has passed away, sadly. he initially served parliament as a police officer from 1969, then as a doorkeeper between-- from 1992, before his time as principal doorkeeper between 2011 and 2016. we thank him for his dedicated service to the palace of westminster, and pass on our deepest condolences to his family and friends.
+- mr speaker, can i wish you and all members and everyone who works across the parliamentary estate a very merry christmas? it's that time of year when we enjoy adaptations of a christmas carol, such as the muppets version with the late sir michael caine as scrooge. now i will not compare the government to those puppets, although more than one minister has looked like beaker on the media rounds. and i will call the prime minister scrooge; nobody could recuse him of being tightfisted. he is, after all, very generous with other people's money. but he still has to deal with his own ghosts of christmas past, present, and future.
+- let us begin with the ghost of christmas past. the sunday times account of the previous prime minister's final days gave the former energy secretary a starring role. he couldn't bring down the costs of energy, but he did far better at bringing down sir keir starmer. some may call it a just transijen[? transition?]. all those times he talked about phasing out unreliable sources of power. we thought he meant oil, but i think we misjudged him. meanwhile we're all bob cratchit, struggling to heat our homes. can we therefore have a debate on moving away from the net zero policies pushing up our energy bills?
+- mr speaker, the ghost of christmas past would also want to raise the prime minister's dealings with manchester city. he has finally published his list of engagements, so late it could be deemed fergie time if it involved the other manchester club. some entries don't even say what was discussed. now i know the prime minister is an everton fan and is used to trying to forget what happened at the football, but this is a little different. we now know that two days after a meeting with manchester city's lawyers in november 2023, he wrote the premier league challenging its regime. so can the leader of the house promise that all meetings, minutes, and correspondence with manchester city held by the prime minister have now been disclosed?
+- now, mr speaker, to the ghosts of christmas present. the bbc poll tax. now, i support the bbc, particularly its local news and radio in rural communities like the scottish borders, but there's a limit to what hard-working families can be expected to pay. it is supposed to be a licence fee, not a poll tax on owning a television. so can the leader set out the legislative timetable for the introduction of this new tax?
+- finally, the ghost of christmas future, which has emerged today in the prime minister's 10-year plan. perhaps it will, one day, be found in the same library shelf as *A Christmas Carol*, as a work of fiction. the prime minister told ITV that every line was fully costed, yet we must wait until next year's spending review to find out how we will all pay for it. many parents have recently received similar documents, long wishlists of expensive requests for somebody else to pay for. at least parents have santa on their side. while the prime minister tells us about 2036, can someone please tell us about 2027? will working people pay less tax? will the government finally decide on rosebank? and can my constituents rely on heating oil to turn on the heating tonight? so will the leader commit to a full day's debate on the 10-year plan when we return in january, with the full costings, funding, and timetable published beforehand? because there is a striking similarity between the ghost of christmas yet to come and the chancellor; whenever anybody asks him a difficult question about the future, he points vaguely into the distance and says absolutely nothing. we now have a 10-year plan, building on the last labour government's five missions, six first steps, and seven pillars of growth. we've nearly got a decent christmas carol out of the government.
+- mr speaker, we-- can i thank everyone who keeps this pal-- this place running? from the clerks, the doorkeepers, to hansard, catering, cleaning, and security staff, as well as our armed forces, emergency services, and all those working over christmas to keep us safe. i wish them, their families, and all members a very merry christmas.
+
+campbell:
+- can i join the hon. gentleman in wishing everyone a happy christmas and a happy new year?
+- mr speaker, the prime minister will shortly set out our landmark plan to rebuild local communities, create jobs, and restore hope. his statement will follow this question session. and i just want to confirm that hard copies of the plan will be available to members via the vote office at 11:15.
+- i want to join the hon. gentleman in paying tribute to the former principal doorkeeper, robin fell, who passed away recently. he was a remarkable figure, and well liked and well respected i think by everyone in the house, and i know that the house would join me in sending our deepest condolences to his loved ones.
+- mr speaker, as we enter the festive period, i want to place on record my thanks, and i'm sure the thanks of the house, to all of our nhs staff, police officers, emergency service personnel, members of the armed forces, who work tirelessly to keep us safe and healthy. and i'm also grateful to our dedicated teachers, who like us, will be looking forward to a rest over christmas. postal workers and community volunteers, they all provide essential services and support, they keep our country country running throughout the year, but their dedication and sacrifice are especially noted during the festive period, when communities often rely on them most.
+- before i get to the hon. gentleman's specific points, as this is the last business questions of the year, i just want to highlight that during this year, 270 members from across the house have raised a range of issues at these sessions, in a number of cases several times. the topics include things like access to banking services, parking and potholes, driving tests, high streets, protection for leaseholders, and protecting our waterways, and i just want to underline, mr speaker, that hon. members should be in absolutely no doubt that this-- the government is committed, and has a record to show for this, but also ambition in tackling these issues, so it does matter what is raised during these sessions, because the government does listen.
+- let me turn now to the specific points that the hon. gentleman rose [sic], and if he's handing out jobs for the period, he did sound a bit like the grinch, i have to say, at times.
+- when we get onto energy bills, what he fails to tell the house, or remind the house, for some odd reason, is that next month households in bands A to D will be getting £100 household energy payment. we're cutting VAT on electricity bills, that's extended until the 30th of june, we're abolishing the gas standing charges, and we have taken action on heating oil, and i know that he has a rural community, and we've expanded the warm homes discount. so we're not going to take any lectures on energy from the hon. gentleman, or indeed anyone on the other side.
+- he mentions the issue of manchester city. the prime minister is being absolutely open about [*opposition member laugh*]-- absolutely open about that. he was, i should remind the house, he was actually the mayor of manchester ["yeah, exactly" female member], and for those of us in urban constituencies, mr speaker, and cities, we know the importance, we know the importance of football clubs in cities, it would be extraordinary if the mayor of a major city wasn't in conversation with football clubs. and i would just remind-- i would just remind the hon. gentleman that he was, he was on record, obviously, of being in conversation with manchester city, but whose also-- he's also on record of being in constant conversation with manchester united. he also talks, obviously, to lancashire cricket club. and in answer, direct answer to the hon. gentleman, he asks about whether everything is out there, this has now been published in full, and it's there for everyone to see.
+- he talked about the bbc, mr speaker, and he said how much he supported it. well, he could have fooled me, because like many members on the opposite side, they talk about supporting the bbc, but when we take action to support the bbc they're nowhere to be found.
+- he also raises the question of the 10-year plan. he won't have to wait very long to hear from the prime minister, who will be attending shortly [pm statement about the plan after bmqs]. and the prime minister has been clear, and i want to be clear, mr speaker, that after years of managed decline under the party opposite, they have left too many communities struggling, high streets declining, and families facing rising costs. what the plan does, and we'll hear about it shortly from the prime minister, it offers the people of britain a new vision for our country, and i think when people see that, mr speaker, they'll draw a very sharp contrast between the words and lack of action from the party opposite.
+
+-----
+
+[BMQs]
+
+BMQs tracker of how many of Shadow LotH questions the LotH answers: **2/3 answered** (↓)
+
+[Happened at 10:38](https://parliamentlive.tv/event/index/6b3896a1-a7a5-4957-8b9f-56b83126612a?in=10:38:49). [Hansard](https://hansard.parliament.uk/commons/2026-12-17) (under "Business of the House").
+
+Lamont stands in for Norman for the 8th time.
+
+*(Business Questions main exchange. `Q`s by John Lamont, answers by Alan Campbell. `REMARK`s are not questions and do not count for the tracker.)*
+
+#### (1) 📜 REMARK: Casting Members
+
+> **LAMONT:** It's that time of year when we enjoy adaptations of *A Christmas Carol*, such as the Muppets version with the late Sir Michael Caine as Scrooge. Now, I will not compare the Government to those puppets, although more than one Minister has looked like Beaker on the media rounds. And I will call the Prime Minister Scrooge; nobody could recuse him of being tightfisted. He is, after all, very generous with other people's money. But he still has to deal with his own ghosts of Christmas past, present, and future.
+
+→
+
+> **CAMPBELL:** [I]f he's handing out jobs for the period, he did sound a bit like the Grinch, I have to say, at times.
+
+#### (2) 📜 REMARK: Energy
+
+> **LAMONT:** Let us begin with the ghost of Christmas past. The *Sunday Times* account of the previous Prime Minister's final days gave the former Energy Secretary a starring role. He couldn't bring down the costs of energy, but he did far better at bringing down Sir Keir Starmer. Some may call it a just transition. All those times he talked about phasing out unreliable sources of power. We thought he meant oil, but I think we misjudged him. Meanwhile we're all Bob Cratchit, struggling to heat our homes. Can we therefore have a debate on moving away from the net zero policies pushing up our energy bills?
+
+→
+
+> **CAMPBELL:** When we get onto energy bills, what he fails to tell the House, or remind the House, for some odd reason, is that next month households in bands A to D will be getting £100 household energy payment. We're cutting VAT on electricity bills, that's extended until the 30th of June, we're abolishing the gas standing charges, and we have taken action on heating oil--and I know that he has a rural community--and we've expanded the warm homes discount. So we're not going to take any lectures on energy from the hon. Gentleman, or indeed anyone on the other side.
+
+(or maybe I should consider this as a question but it's rhetorical I think)
+
+#### (3) ✔️ Q1: Can he promise that all correspondence with Manchester City has been released?
+
+> **LAMONT:** Mr Speaker, the ghost of Christmas past would also want to raise the Prime Minister's dealings with Manchester City. He has finally published his list of engagements, so late it could be deemed Fergie time if it involved the other Manchester club. Some entries don't even say what was discussed. Now, I know the Prime Minister is an Everton fan and is used to trying to forget what happened at the football, but this is a little different. We now know that two days after a meeting with Manchester City's lawyers in November 2023, he wrote the Premier League challenging its regime. So can the Leader of the House promise that all meetings, minutes, and correspondence with Manchester City held by the Prime Minister have now been disclosed?
+
+→
+
+> **CAMPBELL:** The Prime Minister is being absolutely open about that. He was, I should remind the House, he was actually the mayor of Manchester, and for those of us in urban constituencies, Mr Speaker, and cities, we know the importance, we know the importance of football clubs in cities. It would be extraordinary if the mayor of a major city wasn't in conversation with football clubs. And I would just remind the hon. Gentleman that he was, he was on record, obviously, of being in conversation with Manchester City, but he's also on record of being in constant conversation with Manchester United. He also talks, obviously, to Lancashire Cricket Club.
+
+> And in answer, direct answer to the hon. Gentleman, he asks about whether everything is out there, this has now been published in full, and it's there for everyone to see.
+
+#### (4) ❌ Q2: Can he set out the timetable for the introduction of the BBC tax?
+
+> **LAMONT:** Now, Mr Speaker, to the ghost of Christmas present. The BBC poll tax. Now, I support the BBC, particularly its local news and radio in rural communities like the Scottish Borders, but there's a limit to what hard-working families can be expected to pay. It is supposed to be a licence fee, not a poll tax on owning a television. So can the Leader set out the legislative timetable for the introduction of this new tax?
+
+→
+
+> **CAMPBELL:** He talked about the BBC, Mr Speaker, and he said how much he supported it. Well, he could have fooled me, because like many Members on the opposite side, they talk about supporting the BBC, but when we take action to support the BBC they're nowhere to be found.
+
+#### (5) ✔️ Q3: Will he commit to a full day's debate on the 10-year plan, with costings and timetable published beforehand?
+
+> **LAMONT:** Finally, the ghost of Christmas future, which has emerged today in the Prime Minister's 10-year plan. Perhaps it will, one day, be found in the same library shelf as *A Christmas Carol*, as a work of fiction. The Prime Minister told ITV that every line was fully costed, yet we must wait until next year's spending review to find out how we will all pay for it. Many parents have recently received similar documents, long wishlists of expensive requests for somebody else to pay for. At least parents have Santa on their side.
+
+> While the Prime Minister tells us about 2036, can someone please tell us about 2027? Will working people pay less tax? Will the Government finally decide on Rosebank? And can my constituents rely on heating oil to turn on the heating tonight?
+
+> So will the Leader commit to a full day's debate on the 10-year plan when we return in January, with the full costings, funding, and timetable published beforehand? Because there is a striking similarity between the ghost of Christmas yet to come and the Chancellor; whenever anybody asks him a difficult question about the future, he points vaguely into the distance and says absolutely nothing.
+
+> We now have a 10-year plan, building on the last Labour Government's five missions, six first steps, and seven pillars of growth. We've nearly got a decent Christmas carol out of the Government.
+
+→
+
+> **CAMPBELL:** Mr Speaker, the Prime Minister will shortly set out our landmark plan to rebuild local communities, create jobs, and restore hope. His statement will follow this question session. [..]
+
+> He won't have to wait very long to hear from the Prime Minister, who will be attending shortly. And the Prime Minister has been clear, and I want to be clear, Mr Speaker, that after years of managed decline under the party opposite, they have left too many communities struggling, high streets declining, and families facing rising costs. What the plan does, and we'll hear about it shortly from the Prime Minister, it offers the people of Britain a new vision for our country, and I think when people see that, Mr Speaker, they'll draw a very sharp contrast between the words and lack of action from the party opposite.
+
+("no" is a valid answer, and not answering is refusing to commit, right?)
+
+-----
+
+#### ∗ ∗ ∗
+
+- Tributes to Robin Fell, former Principal Doorkeeper in the House of Commons who died recently.
+  + "He initially served Parliament as a police officer from 1969, then as a doorkeeper from 1992, before his time as Principal Doorkeeper between 2011 and 2016. We thank him for his dedicated service to the Palace of Westminster, and pass on our deepest condolences to his family and friends." (Lamont)
+  + "He was a remarkable figure, and well liked and well respected I think by everyone in the House, and I know that the House would join me in sending our deepest condolences to his loved ones." (Campbell)
+- "[A]s this is the last business questions of the year, I just want to highlight that during this year, 270 Members from across the House have raised a range of issues at these sessions, in a number of cases several times. The topics include things like access to banking services, parking and potholes, driving tests, high streets, protection for leaseholders, and protecting our waterways. And I just want to underline, Mr Speaker, that hon. members should be in absolutely no doubt the Government is committed, and has a record to show for this, but also ambition in tackling these issues, so it does matter what is raised during these sessions, because the Government does listen." (Campbell)
+- Christmas recess until Tue 5 January 2027 (non-inclusive)
+
+-----
+
+[Spreadsheet](https://docs.google.com/spreadsheets/d/1bfMFJBynwUYCjbNI-F_FR9vbvz5fAf_zwecvlZEAQjI)
+
+this week, what's occupying ukpol is burnham's surprise announcement about abolishing the house of lords (no one is happy about it, even those who want it think it's not the time / unrealistic timetable)
+
+and about misspelling growth on page 41 of the plan https://www.gov.uk/government/publications/hope-for-britain
 
 {% include fin.html %}

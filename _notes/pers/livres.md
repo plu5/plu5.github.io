@@ -2,7 +2,7 @@
 layout: post
 title: Livres finis
 date: 2026-09-18 00:15
-modified_date: 2026-12-10 04:56
+modified_date: 2026-12-14 13:05
 categories: suivi
 lang: fr
 ---
@@ -31,5 +31,8 @@ lang: fr
 
 § 2026-11-25
 - [en] _The Little Book of H.P. Lovecraft_
+
+§ 2026-12-14
+- [fr] _Candide ou l'optimisme et autres contes_ (Voltaire, Pocket Classiques 6006, 1998)
 
 {% include fin.html %}

@@ -2,7 +2,7 @@
 layout: post
 title: Notes et références pour mes "œuvres"
 date: 2026-10-27 07:57
-modified_date: 2026-12-10 06:30
+modified_date: 2026-12-13 09:08
 categories: scratch
 lang: fr
 ---
@@ -81,5 +81,11 @@ zombies qui reviennent et répètent des choses ils ont dit lors de débats pré
 et ptet que je pourrais intégrer des nouvelles de science-fiction directement, par ex. ils rencontrent une sangsue dans les ruines
 
 reportages, réaction de la presse
+
+motion.
+
+- something displeasing to speakers motion (?!)
+- i beg to move !
+- you can beg all you want but it's not happening.
 
 {% include fin.html %}

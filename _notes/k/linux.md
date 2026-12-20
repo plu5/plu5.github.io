@@ -2,7 +2,7 @@
 layout: post
 title:  "Notes Linux"
 date:   2026-01-16 22:01
-modified_date: 2026-11-30 00:38
+modified_date: 2026-12-19 16:14
 categories: os
 lang: fr
 ---
@@ -379,8 +379,13 @@ combiner vidéos sans réencodage :
 
 ## yt-dlp
 lister vidéos d'une chaîne (cf manpage pour les champs disponibles)
-- yt-dlp --flat-playlist --print "%(timestamp>%Y-%m-%d)s %(title)s %(duration_string)s - %(id)s" "https://www.youtube.com/@lcpassembleenationale/videos"
-  + mais je reçois NA au lieu du timestamp
+- `yt-dlp --flat-playlist --print "%(timestamp>%Y-%m-%d|?)s %(title)s %(duration_string)s - %(id)s" "https://www.youtube.com/@lcpassembleenationale/videos"`
+- à priori `--extractor-args "youtube:lang=fr"` pour éviter que certains titres soient traduits en anglais mais ça ne fonctionne pas
+- limiter par date : `--dateafter today-14day`
+  + `--break-on-reject` pour arrêter le parcours dès qu'une vidéo ne passe plus le filtre de date
+  + mais malheureusement ça ne fonctionne pas car pas de upload date
+- limiter par quantité : `--playlist-end 100`
+- limiter par durée : `--match-filter "duration > 1200"`
 - des champs alternatifs séparés par une virgule : `%(timestamp>%Y-%m-%d,upload_date,release_timestamp,release_date,release_year,modified_timestamp,modified_date|?)s`
 - `id`, `title`, `fulltitle`, `ext`, `alt_title`, `description`, `display_id`, `uploader`, `uploader_id`, `uploader_url`, `license`, `creators`, `timestamp`, `upload_date`, `release_timestamp`, `release_date`, `release_year`, `modified_timestamp`, `modified_date`, `channel`, `channel_id`, `channel_url`, `channerl_follower_count`, `channel_is_verified`, `location`, `duration`, `duration_string`, `view_count`, `concurrent_view_count`, `like_count`, `dislike_count`, `repost_count`, `average_rating`, `comment_count`, `save_count`, `age_limit`, `live_status`, `is_live`, `was_live`, `playable_in_embed`, `availability`, `media_type`, `start_time`, `end_time` (liste non exhaustive)
 
