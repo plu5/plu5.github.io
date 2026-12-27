@@ -2,7 +2,7 @@
 layout: post
 title: Livres finis
 date: 2026-09-18 00:15
-modified_date: 2026-12-14 13:05
+modified_date: 2026-12-26 14:17
 categories: suivi
 lang: fr
 ---
@@ -34,5 +34,8 @@ lang: fr
 
 § 2026-12-14
 - [fr] _Candide ou l'optimisme et autres contes_ (Voltaire, Pocket Classiques 6006, 1998)
+
+§ 2026-12-26
+- [fr] _Le Code de la Route Rousseau 2025_
 
 {% include fin.html %}

@@ -3,7 +3,7 @@ layout: post
 title:  "Phrases françaises"
 date:   2026-01-01
 converted_date: 2026-01-17 02:39
-modified_date: 2026-12-17 10:36
+modified_date: 2026-12-20 15:56
 categories: lang
 lang: fr
 ---
@@ -1409,5 +1409,9 @@ quant à justesse, ça me plaît bien, pourquoi pas parfaite justesse, mais je p
 
 § 2026-12-17
 - le ministre des affaires étrangères [..] a tenté de justifier l'invasion russe en printemps 2022, présentée à l'époque comme une opération spéciale pour sauver les populations de donbass, je le cite, "si les wallons étaient en conflit avec les flamands, chacun comprendrait que la france prenne les armes pour sauver la minorité français en belgique." non, monsieur lavrov. dans notre modèle européen, dans nos démocracies basées sur la citoyenneté, les wallons ne sont pas une minorité française en belgique, ce sont des citoyens belges qui parlent français. ([Frédéric Petit](https://www.youtube.com/watch?v=ERL-r__SinE) 1h17)
+
+§ 2026-12-20
+- On garde un visage sans expression, on hausse simplement les sourcils tout en gardant le contact visuel avec l’importun, et on cligne une fois des yeux très lentement, pendant environ une seconde. (tout est chimie dans notre vie c6)
+- Avant, j’aurais ri nerveusement avec eux, ou bien j’aurais fait un esclandre. (^)
 
 {% include fin.html %}

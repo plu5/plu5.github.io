@@ -2,7 +2,7 @@
 layout: post
 title:  "Notes Linux"
 date:   2026-01-16 22:01
-modified_date: 2026-12-19 16:14
+modified_date: 2026-12-21 05:28
 categories: os
 lang: fr
 ---
@@ -232,6 +232,9 @@ Redirections dans une substitution de commande
 Pas de regex, mais il y a les motifs de globbing `*` `?` `[abc]` `[!abc]`.
 
 Il y a heredocs (`<<`) mais pas de herestrings (`<<<`)
+
+## Saisie
+- USER_PW="$(systemd-ask-password "Enter password:")"
 
 ## Raccourcis shell
 - M-backspace : supprimer mot précédent ←

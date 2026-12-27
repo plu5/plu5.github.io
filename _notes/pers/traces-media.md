@@ -2,7 +2,7 @@
 layout: post
 title:  Traces média
 date:   2026-01-31 21:28
-modified_date: 2026-06-26 03:30
+modified_date: 2026-12-27 07:29
 categories: list
 lang: fr
 ---
@@ -78,7 +78,7 @@ Notes sur ce que je lis/écoute/regarde
 ## [en] Adrian Bush
 ..
 § 2026-05-30
-- je remarque à nouveau que le travail des étudiants est exceptionnel. j'aime bien les hommes attaqués par une créature en mer w3-1 1h16 (par guillaume, comme toujours !)
+- j'aime bien les hommes attaqués par une créature en mer w3-1 1h16
 - il a dit à un moment "ça marcherait avec n'importe quel pinceau texturé" quand il a démontré comment adoucir un bord
 
 ## [en] Political Currency
@@ -377,5 +377,28 @@ Notes sur ce que je lis/écoute/regarde
 ..
 § 2026-06-16
 - on ne devient pas majeur qu'à la mort de ses parents
+
+## [fr] LCP
+..
+§ 2026-12-20
+- Rlry8KHLO-U (mars 2025) un argument de retailleau contre la légalisation des drogues est l'ampleur du marché noir des cigarettes
+- il a dit que les gens qui ont quelque chose à cacher utilisent des téléphones satellite
+
+§ 2026-12-23
+- ViWJs8Fvyks (mars 2025, viginum) prise de conscience du problème de l'ingérence numérique étrangère en 2017. désormais ce n'est pas une question de "si" ; aucun rendez-vous électoral ou référendaire majeur n'est epargné.
+- non seulement créer du faux, mais instrumentaliser le vrai
+- campagnes par l'azerbaïdjan en outre-mer
+- demandes de suppression aux réseaux sociaux, formation (21m "séances de sensibilisation tripartite" avec viginum, l'anssi, et la dgsi) pour tous les candidats et équipes de campagne, osint dans les écoles, publication d'un outil en source ouvert
+- seul homologue en suède
+
+§ 2026-12-24
+- BcACr-9N4U8 (mars 2025) mathias a dit que le métier d'urgentiste est le plus difficile et l'a comparé à la série the pitt. se plaint de réanimation qui prennent leurs urgentistes.
+- la leçon à tirer de la réussite du danemark pendant la pandémie est fermer tôt (quand ils n'avaient que 10 hospitalisés), ne pas laisser les hôpitaux se remplir. chose similaire s'est produit en bretagne. (mesures précoces)
+- 1h39 "moi j'ai des patients qui n'ont rien à faire aux urgences, mais c'est des clodos qui sont dans la rue, et je ne vais pas les laisser crever la nuit. ça fait partie aussi, hélas, de mon boulot."
+- "pour ce qui est de l'intérim, la loi rist. j'ai madame rist en face, c'est bien la loi rist, hein ?" "rist 2"
+- analyse des eaux usées pour la détection des virus
+
+§ 2026-12-27
+- 2HbxwDxX9HA (mars 2025) 47m viginum aide moldavie avec l'ingérence russe dans leurs élections. et il a dit que les russes ont dépensé l'équivalent d'un jour de guerre pour 10 % des voix (par ex. acheté des votes sur telegram)
 
 {% include fin.html %}
